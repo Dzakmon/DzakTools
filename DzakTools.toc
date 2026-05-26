@@ -1,0 +1,34 @@
+## Interface: 120005, 120007
+## Title: DzakTools (TEMPLATE)
+## DefaultState: Disabled
+## Notes: TEMPLATE — search-and-replace placeholders before reuse. Source: C:\Repos\WoW\DzakTools\
+## Author: <your name>
+## Version: 0.1.0
+## SavedVariables: MyAddonDB
+
+# ============================================================
+# This is a TEMPLATE, not a runnable addon. To adopt it:
+#
+#   1. Copy this whole folder into your new addon's directory
+#      (or into Interface\AddOns\YourAddonName\).
+#   2. Rename DzakTools.toc to YourAddonName.toc.
+#   3. Search-and-replace these tokens in every file:
+#        MyAddon       -> YourAddonName       (e.g. DzakSMeldHelper)
+#        MyAddonDB     -> YourAddonDB         (e.g. DzakSMeldHelperDB)
+#        myaddon       -> youraddon           (slash, e.g. dsmh)
+#        MYADDON       -> YOURADDON           (slash constants)
+#        [MA:%s]       -> [YA:%s]             (debug print prefix)
+#   4. Adjust the SavedVariables line above and the Title/Notes/Author.
+#   5. Wire your own DEFAULT_* tables and detection logic in Main.lua.
+#
+# Default state is Disabled so an unedited copy doesn't accidentally
+# load in-game.
+# ============================================================
+
+Libs\LibStub\LibStub.lua
+Libs\LibEditMode\embed.xml
+
+Debug.lua
+Anchor.lua
+Main.lua
+Settings.lua
